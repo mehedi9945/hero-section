@@ -1,0 +1,77 @@
+body{
+    max-width: 960px;
+    background-color: burlywood;
+    margin: 0 auto;
+}
+.navigation ul{
+   display: flex;
+}
+.navigation ul li{
+   list-style-type: none;
+   margin-right: 20px;
+   background-color: blueviolet;
+   padding: 15px;
+}
+.navigation ul li a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 1.25em;
+}
+.navigation li:hover{
+    background-color: brown
+}
+.navigation ul li a:hover{
+    color: white
+    cursor: pointer;
+}
+.hero-container{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 25px;
+    font-size: 1.25em;
+}
+.hero-container img{
+    width: 250px;
+    height: 250px;
+}
+.hero-container button{
+    background-color: greenyellow;
+    padding: 20px;
+    font-size: 1em;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.card-section{
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.card{
+    width: 250px;
+    border: 2px solid rgb(16, 51, 148);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 10px 10px 10px blueviolet;
+}
+.card:hover{
+    background-color: brown;
+}
+.card h3{
+    font-size: 1.25em;
+    font-weight: 700;
+}
+.card img{
+    width: 100px;
+}
+.card button{
+    background-color: greenyellow;
+    padding: 20px;
+    font-size: 1em;
+    border-radius: 15px;
+    cursor: pointer
+}
